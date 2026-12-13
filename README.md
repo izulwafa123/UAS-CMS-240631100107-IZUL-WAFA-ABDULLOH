@@ -131,5 +131,4 @@ ada di [`docs/DOKUMENTASI.md`](docs/DOKUMENTASI.md).
 - **Bantuan AI:** kerangka kode dan dokumentasi disusun dengan bantuan Claude (Anthropic),
   kemudian dipelajari, diuji, dan disesuaikan oleh penulis. Penulis memahami dan dapat menjelaskan
   alur kode saat demonstrasi.
-- Seluruh data di `inventaris_lab.sql` adalah data contoh (dummy), tidak ada data pribadi.<img width="1920" height="1080" alt="Screenshot 2026-12-13 224320" src="https://github.com/user-attachments/assets/df800315-cf0f-4e93-aaad-a7ba0d217843" />
-<img width="1920" height="1080" alt="Screenshot 2026-12-13 224320" src="https://github.com/user-attachments/assets/669cc16d-8c89-4553-82e4-c8e7156277bd" />
+- Seluruh data di `inventaris_lab.sql` adalah data contoh (dummy), tidak ada data pribadi.
