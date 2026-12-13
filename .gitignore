@@ -1,0 +1,6 @@
+application/logs/*
+!application/logs/index.html
+application/cache/sessions/*
+!application/cache/sessions/index.html
+.DS_Store
+Thumbs.db
